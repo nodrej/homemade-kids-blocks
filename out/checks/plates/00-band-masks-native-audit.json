@@ -1,0 +1,103 @@
+{
+  "package_sha256": "a48dc52cb3cc828f16d31e8d1038f043144e712b8cbe8bfdb7c4e1bb1e1c941f",
+  "gcode_md5": "049712936074791ccc3da86d97968c27",
+  "seconds": 8555,
+  "grams": 45.79,
+  "printer_model_id": "Flashforge-AD5X",
+  "tools": [
+    0
+  ],
+  "material": "PLA",
+  "color": "#FFFFFF",
+  "physical_slot_intended": 1,
+  "physical_slot_verified": false,
+  "printer_import_tested": false,
+  "native_motion_matches_current_checked_stls": true,
+  "extrusion_bounds_mm": [
+    [
+      15.521,
+      15.521,
+      0.2
+    ],
+    [
+      204.479,
+      204.479,
+      7.24
+    ]
+  ],
+  "extrusion_percent": {
+    "Custom": 0.10393,
+    "Skirt": 0.15518,
+    "Inner wall": 27.42597,
+    "Outer wall": 37.75542,
+    "Bottom surface": 5.60956,
+    "Internal solid infill": 22.81211,
+    "Top surface": 6.03499,
+    "Overhang wall": 0.10284
+  },
+  "per_object_special_paths": {
+    "1": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "2": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "3": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "4": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "5": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "6": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "7": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "8": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    },
+    "9": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    }
+  }
+}

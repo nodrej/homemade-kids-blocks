@@ -1,0 +1,29 @@
+__pycache__/
+.pytest_cache/
+out/build.log
+out/checks/tmp/
+orca/*.bak
+00000.log
+result.json
+out/checks/gui-*.json
+out/checks/header*.png
+out/checks/gui-*.png
+out/checks/fit-gui.png
+out/checks/orca-gui.log
+out/checks/gui.png
+out/preview/Metadata/
+
+# Tool execution logs and development transcripts are local only.
+*.log
+out/checks/repair-development.txt
+
+# Plate-check working copies are local evidence, not deliverable native packages.
+out/checks/plates/gui-data/
+out/checks/plates/*/check-sliced.3mf
+out/checks/plates/*/plate_*.gcode
+out/checks/plates/gui*.png
+.fdm-tools
+.venv/
+orca.yaml
+.orca/
+.worktreeinclude

@@ -1,0 +1,47 @@
+{
+  "package_sha256": "28dd5a9c1e8623ca5151944db23d83a58733bd27c896335ab645f424338b1270",
+  "gcode_md5": "009739f2f9905d7448549817613f297d",
+  "seconds": 999,
+  "grams": 5.15,
+  "printer_model_id": "Flashforge-AD5X",
+  "tools": [
+    0
+  ],
+  "material": "PLA",
+  "color": "#FFFFFF",
+  "physical_slot_intended": 1,
+  "physical_slot_verified": false,
+  "printer_import_tested": false,
+  "native_motion_matches_current_checked_stls": true,
+  "extrusion_bounds_mm": [
+    [
+      79.521,
+      79.521,
+      0.2
+    ],
+    [
+      140.479,
+      140.479,
+      7.24
+    ]
+  ],
+  "extrusion_percent": {
+    "Custom": 0.92524,
+    "Skirt": 0.49919,
+    "Inner wall": 27.12815,
+    "Outer wall": 37.34543,
+    "Bottom surface": 5.54865,
+    "Internal solid infill": 22.5644,
+    "Top surface": 5.88721,
+    "Overhang wall": 0.10172
+  },
+  "per_object_special_paths": {
+    "1": {
+      "Overhang wall": {
+        "segments": 18,
+        "z_min": 3.56,
+        "z_max": 6.28
+      }
+    }
+  }
+}
